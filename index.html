@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#0a2a3f" />
+    <meta name="theme-color" content="#0a2a3f" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a2a3f" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Michelle's Apotheke</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="gameCanvas" aria-label="Michelle's Apotheke Spiel" role="img"></canvas>
+      <section id="loadingScreen" class="loading-screen visible" aria-live="polite">
+        <div class="loading-card">
+          <h2>Lade Michelle's Apotheke</h2>
+          <p id="loadingStatus">Assets werden geladen...</p>
+          <div class="loading-bar"><span class="loading-bar-fill"></span></div>
+        </div>
+      </section>
+
+      <header class="hud">
+        <div class="hud-block">
+          <span class="hud-label">Score</span>
+          <span id="scoreValue" class="hud-value">0</span>
+        </div>
+        <div class="hud-block">
+          <span class="hud-label">Combo</span>
+          <span id="comboValue" class="hud-value combo">x1</span>
+        </div>
+        <div class="hud-block">
+          <span class="hud-label">Best</span>
+          <span id="bestValue" class="hud-value">0</span>
+        </div>
+        <div class="hud-block lives-block">
+          <span class="hud-label">Leben</span>
+          <span id="lives" class="lives-inline" aria-live="polite"></span>
+        </div>
+      </header>
+
+      <div id="startBestTop" class="start-top-best" aria-live="polite">
+        <span class="start-best-label">Highscore</span>
+        <strong id="startBest" class="start-best-value">0</strong>
+      </div>
+
+      <section id="startScreen" class="panel">
+        <h1>Michelle's Apotheke</h1>
+        <p>Willkommen in Michelle's Apotheke. Sammle Punkte mit präzisen Schnitten.</p>
+        <div class="start-legend">
+          <div class="legend-item">
+            <span class="legend-icon icon-pill" aria-hidden="true"></span>
+            <p><strong>Pille</strong><br />Schneiden = Punkte & Combo.</p>
+          </div>
+          <div class="legend-item">
+            <span class="legend-icon icon-pack" aria-hidden="true"></span>
+            <p><strong>Packung</strong><br />Startet Rush mit vielen Bonus-Pillen.</p>
+          </div>
+          <div class="legend-item danger">
+            <span class="legend-icon icon-virus" aria-hidden="true"></span>
+            <p><strong>Virus</strong><br />Treffer = 1 Leben weg.</p>
+          </div>
+          <div class="legend-item danger">
+            <span class="legend-icon icon-syringe" aria-hidden="true"></span>
+            <p><strong>Spritze</strong><br />Treffer = 1 Leben weg + 2s gelähmt.</p>
+          </div>
+        </div>
+        <p class="hint">Steuerung: wischen zum Schneiden.</p>
+        <button id="startButton" class="cta">Start</button>
+      </section>
+
+      <section id="gameOverScreen" class="panel">
+        <h2>Game Over</h2>
+        <p>Score: <strong id="finalScore">0</strong></p>
+        <p>Best: <strong id="finalBest">0</strong></p>
+        <button id="restartButton" class="cta">Nochmal spielen</button>
+      </section>
+    </div>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>

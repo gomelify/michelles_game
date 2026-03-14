@@ -1,0 +1,1192 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "Michelle's Apotheke",
+    "assetFormat": "webp",
+    "defaultShadow": {
+      "rx": 0.62,
+      "ry": 0.23,
+      "y": 0.62,
+      "alpha": 0.34
+    }
+  },
+  "pills": [
+    {
+      "id": "ibuprofen",
+      "type": "pill",
+      "gameplayType": "capletIbuprofen",
+      "image": "./assets/images/pills/iboprofen.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "caplet",
+      "shadow": {
+        "rx": 0.64,
+        "ry": 0.23,
+        "y": 0.64,
+        "alpha": 0.35
+      },
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 8
+      },
+      "fit": "contain",
+      "label": "Ibuprofen",
+      "weight": 8
+    },
+    {
+      "id": "aspirin",
+      "type": "pill",
+      "gameplayType": "tabletAspirin",
+      "image": "./assets/images/pills/aspirin.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 8
+      },
+      "fit": "contain",
+      "label": "Aspirin",
+      "weight": 8
+    },
+    {
+      "id": "cetirizine",
+      "type": "pill",
+      "gameplayType": "tabletCetirizinMini",
+      "image": "./assets/images/pills/cetrizin.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 20,
+        "max": 30,
+        "weight": 6
+      },
+      "fit": "contain",
+      "label": "Cetirizin",
+      "weight": 6
+    },
+    {
+      "id": "globuli",
+      "type": "pill",
+      "gameplayType": "tabletCetirizinGlobuli",
+      "image": "./assets/images/pills/cetrizin.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 4,
+        "max": 6,
+        "weight": 0
+      },
+      "fit": "contain",
+      "label": "Globuli",
+      "weight": 0
+    },
+    {
+      "id": "amoxicillin",
+      "type": "pill",
+      "gameplayType": "capsuleAmoxicillin",
+      "image": "./assets/images/pills/amoxicillin.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "capsule",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 4
+      },
+      "fit": "contain",
+      "label": "Amoxicillin",
+      "weight": 4
+    },
+    {
+      "id": "antazida",
+      "type": "pill",
+      "gameplayType": "tabletAntazida",
+      "image": "./assets/images/pills/antazida.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 20,
+        "max": 30,
+        "weight": 1
+      },
+      "fit": "contain",
+      "label": "Antazida",
+      "weight": 1
+    },
+    {
+      "id": "cephalexin",
+      "type": "pill",
+      "gameplayType": "capsuleCephalexin",
+      "image": "./assets/images/pills/cephalexin.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "capsule",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 1
+      },
+      "fit": "contain",
+      "label": "Cephalexin",
+      "weight": 1
+    },
+    {
+      "id": "magnesium",
+      "type": "pill",
+      "gameplayType": "tabletMagnesium",
+      "image": "./assets/images/pills/magnesium.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 1
+      },
+      "fit": "contain",
+      "label": "Magnesium",
+      "weight": 1
+    },
+    {
+      "id": "paracetamol",
+      "type": "pill",
+      "gameplayType": "capletParacetamol",
+      "image": "./assets/images/pills/paracetamol.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "caplet",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 2
+      },
+      "fit": "contain",
+      "label": "Paracetamol",
+      "weight": 2
+    },
+    {
+      "id": "viagra",
+      "type": "pill",
+      "gameplayType": "viagraBlue",
+      "image": "./assets/images/pills/viagra.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 1
+      },
+      "fit": "contain",
+      "label": "Viagra",
+      "weight": 1
+    },
+    {
+      "id": "omega3",
+      "type": "pill",
+      "gameplayType": "softgelOmega",
+      "image": "./assets/images/pills/omega.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "softgel",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 1
+      },
+      "fit": "contain",
+      "label": "Omega-3",
+      "weight": 1
+    },
+    {
+      "id": "vitamin_a",
+      "type": "pill",
+      "gameplayType": "capsuleSun",
+      "image": "",
+      "scale": {
+        "w": 2.2,
+        "h": 1.12
+      },
+      "sliceProfile": "capsule",
+      "spawn": {
+        "min": 24,
+        "max": 40,
+        "weight": 0
+      },
+      "label": "Vitamin A",
+      "weight": 0
+    },
+    {
+      "id": "vitamin_b",
+      "type": "pill",
+      "gameplayType": "capsuleBerry",
+      "image": "./assets/images/pills/vitamin.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "capsule",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 9
+      },
+      "fit": "contain",
+      "label": "Vitamin",
+      "weight": 9
+    },
+    {
+      "id": "vitamin_c",
+      "type": "pill",
+      "gameplayType": "capsuleMint",
+      "image": "",
+      "scale": {
+        "w": 2.2,
+        "h": 1.12
+      },
+      "sliceProfile": "capsule",
+      "spawn": {
+        "min": 24,
+        "max": 40,
+        "weight": 0
+      },
+      "label": "Vitamin C",
+      "weight": 0
+    },
+    {
+      "id": "vitamin_d",
+      "type": "pill",
+      "gameplayType": "softgel",
+      "image": "./assets/images/pills/vitaminD.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "softgel",
+      "spawn": {
+        "min": 24,
+        "max": 36,
+        "weight": 2
+      },
+      "fit": "contain",
+      "label": "Vitamin D",
+      "weight": 2
+    },
+    {
+      "id": "vitamin_e",
+      "type": "pill",
+      "gameplayType": "softgelVitaminE",
+      "image": "./assets/images/pills/vitaminE.webp",
+      "scale": {
+        "w": 2,
+        "h": 2
+      },
+      "sliceProfile": "softgel",
+      "spawn": {
+        "min": 19,
+        "max": 29,
+        "weight": 0.7
+      },
+      "fit": "contain",
+      "label": "Vitamin E",
+      "weight": 0.7
+    },
+    {
+      "id": "tilidin",
+      "type": "pill",
+      "gameplayType": "capsuleTilidin",
+      "image": "",
+      "scale": {
+        "w": 2.2,
+        "h": 1.12
+      },
+      "sliceProfile": "capsule",
+      "spawn": {
+        "min": 24,
+        "max": 40,
+        "weight": 0
+      },
+      "label": "Tilidin",
+      "weight": 0
+    },
+    {
+      "id": "propofol",
+      "type": "pill",
+      "gameplayType": "capsulePropofol",
+      "image": "",
+      "scale": {
+        "w": 2.2,
+        "h": 1.12
+      },
+      "sliceProfile": "capsule",
+      "spawn": {
+        "min": 24,
+        "max": 40,
+        "weight": 0
+      },
+      "label": "Propofol",
+      "weight": 0
+    },
+    {
+      "id": "vomex",
+      "type": "pill",
+      "gameplayType": "tabletVomex",
+      "image": "",
+      "scale": {
+        "w": 1.9,
+        "h": 1.55
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 22,
+        "max": 34,
+        "weight": 0
+      },
+      "label": "Vomex",
+      "weight": 0
+    },
+    {
+      "id": "buscopan",
+      "type": "pill",
+      "gameplayType": "tabletBuscopan",
+      "image": "",
+      "scale": {
+        "w": 1.9,
+        "h": 1.55
+      },
+      "sliceProfile": "tablet",
+      "spawn": {
+        "min": 22,
+        "max": 34,
+        "weight": 0
+      },
+      "label": "Buscopan",
+      "weight": 0
+    },
+    {
+      "id": "imupret",
+      "type": "pill",
+      "gameplayType": "softgelImupret",
+      "image": "",
+      "scale": {
+        "w": 1.76,
+        "h": 1.06
+      },
+      "sliceProfile": "softgel",
+      "spawn": {
+        "min": 22,
+        "max": 34,
+        "weight": 0
+      },
+      "label": "Imupret",
+      "weight": 0
+    },
+    {
+      "id": "insulin_syringe_small",
+      "type": "pill",
+      "gameplayType": "insulinSyringe",
+      "image": "",
+      "scale": {
+        "w": 2.08,
+        "h": 0.66
+      },
+      "sliceProfile": "syringe",
+      "spawn": {
+        "min": 16,
+        "max": 24,
+        "weight": 0
+      },
+      "label": "Insulin",
+      "weight": 0
+    }
+  ],
+  "packs": [
+    {
+      "id": "aspirin_pack",
+      "type": "specialPack",
+      "gameplayType": "packAspirin",
+      "image": "./assets/images/packs/aspirin.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "shadow": {
+        "rx": 0.66,
+        "ry": 0.25,
+        "y": 0.66,
+        "alpha": 0.34
+      },
+      "spawn": {
+        "min": 36,
+        "max": 50,
+        "weight": 2.2
+      },
+      "rushKey": "rush_aspirin"
+    },
+    {
+      "id": "ibuprofen_pack",
+      "type": "specialPack",
+      "gameplayType": "packIbuprofen",
+      "image": "./assets/images/packs/ibuprofen.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "spawn": {
+        "min": 36,
+        "max": 50,
+        "weight": 2.2
+      },
+      "rushKey": "rush_ibuprofen"
+    },
+    {
+      "id": "cetirizine_pack",
+      "type": "specialPack",
+      "gameplayType": "packCetirizin",
+      "image": "./assets/images/packs/cetrizin.webp",
+      "scale": {
+        "w": 2.72,
+        "h": 1.81
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "spawn": {
+        "min": 36,
+        "max": 50,
+        "weight": 2.2
+      },
+      "rushKey": "rush_cetirizine"
+    },
+    {
+      "id": "antibiotic_pack",
+      "type": "specialPack",
+      "gameplayType": "packAntibiotika",
+      "image": "./assets/images/packs/antibiotic_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_antibiotic"
+    },
+    {
+      "id": "insulin_pack",
+      "type": "specialPack",
+      "gameplayType": "packInsulin",
+      "image": "./assets/images/packs/insulin_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_insulin"
+    },
+    {
+      "id": "viagra_pack",
+      "type": "specialPack",
+      "gameplayType": "packViagra",
+      "image": "./assets/images/packs/viagra.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "spawn": {
+        "min": 36,
+        "max": 50,
+        "weight": 0.45
+      },
+      "rushKey": "rush_viagra"
+    },
+    {
+      "id": "blister_bonus",
+      "type": "specialPack",
+      "gameplayType": "packBlister",
+      "image": "./assets/images/packs/blister.webp",
+      "scale": {
+        "w": 2.5,
+        "h": 1.6
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "spawn": {
+        "min": 54,
+        "max": 72,
+        "weight": 1.5
+      },
+      "label": "Blister Bonus"
+    },
+    {
+      "id": "glass_bonus",
+      "type": "specialPack",
+      "gameplayType": "packGlass",
+      "image": "./assets/images/packs/glas.webp",
+      "scale": {
+        "w": 2.28,
+        "h": 1.48
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "spawn": {
+        "min": 48,
+        "max": 64,
+        "weight": 0.58
+      },
+      "label": "Glass Bonus"
+    },
+    {
+      "id": "globuli_pack",
+      "type": "specialPack",
+      "gameplayType": "packGlobuli",
+      "image": "./assets/images/packs/globuli.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "spawn": {
+        "min": 38,
+        "max": 52,
+        "weight": 1.12
+      },
+      "rushKey": "rush_globuli",
+      "label": "Globuli Pack"
+    },
+    {
+      "id": "super_pill_pack",
+      "type": "specialPack",
+      "gameplayType": "packSuperPill",
+      "image": "./assets/images/packs/superPill.webp",
+      "scale": {
+        "w": 2.2,
+        "h": 1.5
+      },
+      "sliceProfile": "pack",
+      "fit": "trimContain",
+      "spawn": {
+        "min": 40,
+        "max": 56,
+        "weight": 0.34
+      },
+      "rushKey": "rush_superpill",
+      "label": "Super Pill"
+    },
+    {
+      "id": "omega3_pack",
+      "type": "specialPack",
+      "gameplayType": "packOmega3",
+      "image": "./assets/images/packs/omega3_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_omega3"
+    },
+    {
+      "id": "tilidin_pack",
+      "type": "specialPack",
+      "gameplayType": "packTilidin",
+      "image": "./assets/images/packs/tilidin_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_tilidin"
+    },
+    {
+      "id": "propofol_pack",
+      "type": "specialPack",
+      "gameplayType": "packPropofol",
+      "image": "./assets/images/packs/propofol_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_propofol"
+    },
+    {
+      "id": "vomex_pack",
+      "type": "specialPack",
+      "gameplayType": "packVomex",
+      "image": "./assets/images/packs/vomex_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_vomex"
+    },
+    {
+      "id": "buscopan_pack",
+      "type": "specialPack",
+      "gameplayType": "packBuscopan",
+      "image": "./assets/images/packs/buscopan_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_buscopan"
+    },
+    {
+      "id": "imupret_pack",
+      "type": "specialPack",
+      "gameplayType": "packImupret",
+      "image": "./assets/images/packs/imupret_pack.webp",
+      "scale": {
+        "w": 2.18,
+        "h": 1.45
+      },
+      "sliceProfile": "pack",
+      "spawn": {
+        "min": 36,
+        "max": 50
+      },
+      "rushKey": "rush_imupret"
+    }
+  ],
+  "hazards": [
+    {
+      "id": "virus",
+      "type": "virus",
+      "gameplayType": "virus",
+      "image": "./assets/images/hazards/virus.webp",
+      "scale": {
+        "w": 2.04,
+        "h": 2.04
+      },
+      "sliceProfile": "round",
+      "fit": "trimContain",
+      "shadow": {
+        "rx": 0.6,
+        "ry": 0.22,
+        "y": 0.65,
+        "alpha": 0.34
+      }
+    },
+    {
+      "id": "syringe",
+      "type": "hazard",
+      "gameplayType": "syringe",
+      "image": "./assets/images/hazards/syringe.webp",
+      "scale": {
+        "w": 3.3,
+        "h": 1.22
+      },
+      "sliceProfile": "syringe",
+      "fit": "trimContain",
+      "shadow": {
+        "rx": 0.66,
+        "ry": 0.2,
+        "y": 0.6,
+        "alpha": 0.34
+      }
+    }
+  ],
+  "bosses": [
+    {
+      "id": "michelle",
+      "nameKey": "michelle",
+      "people": [
+        "./people/michelle1.webp"
+      ],
+      "voices": [
+        "./voices/michelle1.mp3",
+        "./voices/michelle2.mp3",
+        "./voices/michelle3.mp3",
+        "./voices/michelle4.mp3"
+      ]
+    }
+  ],
+  "audio": {
+    "music_base": {
+      "files": [
+        "./assets/audio/music/main1.mp3"
+      ],
+      "volume": 0.203,
+      "loop": false,
+      "crossfadeGroup": "bgm"
+    },
+    "music_intense": {
+      "files": [
+        "./assets/audio/music/main2.mp3"
+      ],
+      "volume": 0.203,
+      "loop": true,
+      "crossfadeGroup": "bgm"
+    },
+    "sword": {
+      "files": [
+        "./assets/audio/sfx/sword.mp3"
+      ],
+      "volume": 0.518
+    },
+    "slice": {
+      "files": [
+        "./assets/audio/sfx/sword.mp3"
+      ],
+      "volume": 0.518
+    },
+    "hazard_hit": {
+      "files": [
+        "./assets/audio/sfx/lost_life.mp3"
+      ],
+      "volume": 0.95
+    },
+    "lost_life": {
+      "files": [
+        "./assets/audio/sfx/lost_life.mp3"
+      ],
+      "volume": 1
+    },
+    "cough": {
+      "files": [
+        "./assets/audio/sfx/cough.mp3"
+      ],
+      "volume": 1
+    },
+    "pack_hit": {
+      "files": [
+        "./assets/audio/sfx/rush.mp3"
+      ],
+      "volume": 0.95
+    },
+    "special_hit": {
+      "files": [
+        "./assets/audio/sfx/special_hit.mp3"
+      ],
+      "volume": 1
+    },
+    "glass": {
+      "files": [
+        "./assets/audio/sfx/glass.mp3"
+      ],
+      "volume": 1
+    },
+    "boss_spawn": {
+      "files": [
+        "./assets/audio/sfx/boss.mp3"
+      ],
+      "volume": 0.95
+    },
+    "boss_explode": {
+      "files": [
+        "./assets/audio/sfx/boom.mp3"
+      ],
+      "volume": 1
+    },
+    "boss_boom": {
+      "files": [
+        "./assets/audio/sfx/boom.mp3"
+      ],
+      "volume": 1
+    },
+    "game_over": {
+      "files": [
+        "./assets/audio/sfx/game_over.mp3"
+      ],
+      "volume": 1
+    }
+  },
+  "rushProfiles": {
+    "rush_aspirin": {
+      "label": "ASPIRIN RUSH",
+      "tint": "#58ceff",
+      "glow": "#69deff",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "tabletAspirin"
+      ]
+    },
+    "rush_ibuprofen": {
+      "label": "IBUPROFEN RUSH",
+      "tint": "#5df2ce",
+      "glow": "#63f5d5",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "capletIbuprofen"
+      ]
+    },
+    "rush_cetirizine": {
+      "label": "CETIRIZIN RUSH",
+      "tint": "#c5a0ff",
+      "glow": "#d1b3ff",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "tabletCetirizinMini"
+      ]
+    },
+    "rush_antibiotic": {
+      "label": "ANTIBIOTIKA RUSH",
+      "tint": "#ffb86f",
+      "glow": "#ffc57d",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "capsuleSun",
+        "capsuleBerry",
+        "capsuleMint"
+      ]
+    },
+    "rush_insulin": {
+      "label": "INSULIN RUSH",
+      "tint": "#87d9ff",
+      "glow": "#9ee4ff",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "insulinSyringe"
+      ]
+    },
+    "rush_viagra": {
+      "label": "VIAGRA RUSH",
+      "tint": "#7ab7ff",
+      "glow": "#85c1ff",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "viagraBlue"
+      ]
+    },
+    "rush_globuli": {
+      "label": "GLOBULI RUSH",
+      "tint": "#ffe39f",
+      "glow": "#fff0c2",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.05,
+        0.1
+      ],
+      "batch": [
+        3,
+        6
+      ],
+      "duration": [
+        8,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "tabletCetirizinGlobuli"
+      ]
+    },
+    "rush_superpill": {
+      "label": "SUPER RUSH",
+      "tint": "#ffd36f",
+      "glow": "#ffe8a0",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.045,
+        0.085
+      ],
+      "batch": [
+        5,
+        9
+      ],
+      "duration": [
+        8,
+        12
+      ],
+      "softCap": 28,
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "capsuleSun",
+        "capsuleBerry",
+        "capsuleMint",
+        "tabletAspirin",
+        "capletIbuprofen",
+        "tabletCetirizinMini",
+        "viagraBlue",
+        "softgelOmega",
+        "softgelImupret",
+        "capsuleTilidin",
+        "capsulePropofol",
+        "tabletVomex",
+        "tabletBuscopan"
+      ]
+    },
+    "rush_omega3": {
+      "label": "OMEGA-3 RUSH",
+      "tint": "#d29a5f",
+      "glow": "#e0a768",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "softgelOmega"
+      ]
+    },
+    "rush_tilidin": {
+      "label": "TILIDIN RUSH",
+      "tint": "#ffb98e",
+      "glow": "#ffcda9",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "capsuleTilidin"
+      ]
+    },
+    "rush_propofol": {
+      "label": "PROPOFOL RUSH",
+      "tint": "#9fd4df",
+      "glow": "#bde8f2",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "capsulePropofol"
+      ]
+    },
+    "rush_vomex": {
+      "label": "VOMEX RUSH",
+      "tint": "#f0a6cf",
+      "glow": "#ffc3e2",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "tabletVomex"
+      ]
+    },
+    "rush_buscopan": {
+      "label": "BUSCOPAN RUSH",
+      "tint": "#95db97",
+      "glow": "#b6efb8",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "tabletBuscopan"
+      ]
+    },
+    "rush_imupret": {
+      "label": "IMUPRET RUSH",
+      "tint": "#d9ab6f",
+      "glow": "#efc891",
+      "musicMode": "intense",
+      "spawnRate": [
+        0.12,
+        0.22
+      ],
+      "batch": [
+        1,
+        3
+      ],
+      "duration": [
+        7,
+        12
+      ],
+      "hazardsDisabled": true,
+      "allowedPills": [
+        "softgelImupret"
+      ]
+    }
+  },
+  "spawnDefaults": {
+    "specialStart": [
+      16,
+      24
+    ],
+    "specialInterval": [
+      34,
+      54
+    ],
+    "frenzySoftCap": 15
+  }
+}

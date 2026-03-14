@@ -1,0 +1,18 @@
+{
+  "name": "Michelle's Apotheke",
+  "short_name": "Apotheke",
+  "description": "Slice Pillen, vermeide Viren.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#081b2f",
+  "theme_color": "#0a2a3f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
